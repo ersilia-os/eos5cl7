@@ -1,0 +1,41 @@
+{
+  "eos_id": "eos5cl7",
+  "slug": "ngonorrhoeae-inhibition",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "ml_task": "classification",
+  "status": "extracted",
+  "caveat": "17 of the 282 published compounds are missing: RDKit could not read their structures, so the served model was not trained on them either.",
+  "licence_note": "Licence values are copied from the October record and are under review.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "full",
+  "data_match": "exact",
+  "endpoints": [
+    {
+      "name": "ngonorrhoeae_inhibition_rank",
+      "status": "extracted",
+      "file": "data/ngonorrhoeae_inhibition_rank.csv",
+      "n_rows": 265,
+      "n_positives": 146,
+      "label_type": "binary",
+      "label_rule": "1 = active against N. gonorrhoeae, MIC of 8 ug/mL or less (the authors' Active field), 0 = inactive",
+      "n_excluded": 0,
+      "n_dropped": 17,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos5cl7/blob/80b91e229c02fed08bd005aeafe0fa0e8786a5e6/model/framework/fit/data/processed_data/training_set.csv",
+      "source_key": "columns SMILES and Active",
+      "former_name": "ngonorrhoeae_inhibition_probability",
+      "data_license": "NOASSERTION",
+      "data_license_basis": "unrecorded",
+      "evidence": "December review and fit/README.md: final model trained on all 265 stored compounds (146 actives)",
+      "note": "9 of the 35 compounds with an MIC of exactly 8 are labelled inactive in the source. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and RDKit.",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
